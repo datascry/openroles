@@ -316,6 +316,13 @@
   },
   {
     "ats": "workable",
+    "slug": "2c2p",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "2finskin-media",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -334,6 +341,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "3-leaf-realty",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -525,6 +539,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "4leaf-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -851,6 +872,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "aalbu-brothers",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -1469,10 +1497,24 @@
   },
   {
     "ats": "workable",
+    "slug": "acoustofab",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "acquirejobs",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "acquisition-reps",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -1487,6 +1529,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "acs-group-2",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -2014,6 +2063,13 @@
   },
   {
     "ats": "workable",
+    "slug": "admed-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "admie",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -2525,6 +2581,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "affinity-hospice-care",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -3663,6 +3726,13 @@
   },
   {
     "ats": "workable",
+    "slug": "alexander-valley-healthcare",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "alexanders",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -3808,6 +3878,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "all-about-aba-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -4122,6 +4199,13 @@
   },
   {
     "ats": "workable",
+    "slug": "almstead-tree-and-shrub-care",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "aln",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -4403,6 +4487,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "altro",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -4744,6 +4835,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ameritech-contracting-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "ameritel-bpo",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -4754,6 +4852,13 @@
     "slug": "ametris",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "ametsa-packaging",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -4935,6 +5040,20 @@
   },
   {
     "ats": "workable",
+    "slug": "ananinja",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "anaqua",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "anatomage",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -5085,6 +5204,13 @@
   },
   {
     "ats": "workable",
+    "slug": "aniai",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "anicare",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -5222,6 +5348,13 @@
     "slug": "anspire",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "answerhero",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -5505,6 +5638,13 @@
   },
   {
     "ats": "workable",
+    "slug": "apm-manufacturing",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "apm-monaco",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -5520,6 +5660,13 @@
     "slug": "apna",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "apnimed",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -6014,6 +6161,13 @@
   },
   {
     "ats": "workable",
+    "slug": "aradigm",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "araic",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -6136,6 +6290,13 @@
   },
   {
     "ats": "workable",
+    "slug": "archipro",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "archipro-3",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -6178,6 +6339,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "archstone-foundation",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -6242,6 +6410,13 @@
     "slug": "arena-investors-lp",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "arenaonline",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -6689,6 +6864,13 @@
     "slug": "aryng",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "as-equity-partners",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -7391,6 +7573,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ats-institute",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "attadale-partners-llc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -7604,6 +7793,13 @@
     "slug": "auria",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "aurity",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -7856,6 +8052,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "avalore",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -8214,6 +8417,13 @@
   },
   {
     "ats": "workable",
+    "slug": "axis-therapyand-performance",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "axius",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -8238,6 +8448,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "axon-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -8352,6 +8569,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "azorra-limited",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -8542,6 +8766,13 @@
   },
   {
     "ats": "workable",
+    "slug": "baily-garner",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "baird-and-warner",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -8654,6 +8885,13 @@
   },
   {
     "ats": "workable",
+    "slug": "bamba",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "bame-recruitment-limited",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -8742,6 +8980,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "bankstechnoloiges",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -8979,6 +9224,13 @@
   },
   {
     "ats": "workable",
+    "slug": "bathand-cabinet-experts",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "bathmate",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -9139,6 +9391,13 @@
   },
   {
     "ats": "workable",
+    "slug": "bda-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "bdswiss",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -9243,6 +9502,13 @@
     "slug": "beamng",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "beanstalk-agtech",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -9643,6 +9909,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "best-home-health-providers",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -10082,6 +10355,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "big-potato",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -10530,6 +10810,13 @@
   },
   {
     "ats": "workable",
+    "slug": "bitfreighter",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "bitful-consulting",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -10961,6 +11248,13 @@
   },
   {
     "ats": "workable",
+    "slug": "blitzed",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "blixt",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -11197,6 +11491,13 @@
     "slug": "blue-value-ae",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "blue-view-builder",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -11758,6 +12059,13 @@
   },
   {
     "ats": "workable",
+    "slug": "bookflowgo",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "booknook-inc",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -11928,6 +12236,13 @@
   },
   {
     "ats": "workable",
+    "slug": "boston-metal",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "botify-jobs",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -11958,6 +12273,13 @@
     "status": "transient_failure",
     "last_probed_at": "1970-01-01T00:00:00.000Z",
     "first_seen_at": "2026-08-03T05:58:34.351Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "bottle-nexus",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -12119,6 +12441,13 @@
     "slug": "brady-martz-and-associates",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "brainbox-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -12820,6 +13149,13 @@
   },
   {
     "ats": "workable",
+    "slug": "brunswick-cove-living-center-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "brxperformance",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -13440,6 +13776,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "byrider",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -14214,6 +14557,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cape",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cape-mentelle-vineyards-1",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -14225,6 +14575,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "caperion-computing",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -14717,6 +15074,13 @@
   },
   {
     "ats": "workable",
+    "slug": "careyand-co-dot-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "carfair",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -14731,9 +15095,30 @@
   },
   {
     "ats": "workable",
+    "slug": "caring-hand-home-health-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "caring-pathways-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "caringforothers",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "caringhand-home-health-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -14974,6 +15359,13 @@
     "slug": "cascadestaffing",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "cascadia",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -15404,6 +15796,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cel-critical-power",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "celeb-magazine",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -15699,6 +16098,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cg-service-pros",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cg-tech-services-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -15727,6 +16133,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "chabills-tire-and-auto-service",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -16087,6 +16500,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cheerful-monster",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "chefaa",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -16163,6 +16583,13 @@
     "slug": "chesapeake-contracting-group",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "chesapeake-plywood",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -17436,6 +17863,13 @@
   },
   {
     "ats": "workable",
+    "slug": "clmi-group-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "clockwork-labs",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -17505,6 +17939,13 @@
     "slug": "cloudacademy",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "cloudbreakenergy",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -18259,6 +18700,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cognna",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cogrammar",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -18717,6 +19165,20 @@
   },
   {
     "ats": "workable",
+    "slug": "commonwealth-markets-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "commonwealth-medical-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "communicatehealth-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -18868,6 +19330,13 @@
   },
   {
     "ats": "workable",
+    "slug": "compass-cargo-airlines",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "compass-education",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -18890,6 +19359,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "complead",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -18955,6 +19431,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "compute-co",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -19174,6 +19657,13 @@
   },
   {
     "ats": "workable",
+    "slug": "conklin-automotive",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "connect-2-cleanrooms",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -19248,6 +19738,20 @@
     "slug": "connelly-school-of-the-holy-child",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "conner-industries-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "connexa",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -19634,6 +20138,13 @@
   },
   {
     "ats": "workable",
+    "slug": "convoy-finance",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cookd",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -19769,6 +20280,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "cordialsys",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -19937,6 +20455,13 @@
     "slug": "corrata",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "correll",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -20621,6 +21146,13 @@
   },
   {
     "ats": "workable",
+    "slug": "creed-medical",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cremalab",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -20921,6 +21453,13 @@
     "slug": "crown-equipment-thailand-co-dot-ltd",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "crown-homes-real-estate",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -21488,6 +22027,13 @@
   },
   {
     "ats": "workable",
+    "slug": "cwill-us",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "cxg",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -21597,6 +22143,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "cym-living",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -21860,6 +22413,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "dan-rak-design",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -22247,6 +22807,13 @@
   },
   {
     "ats": "workable",
+    "slug": "davis-farr",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "davis-partnership-architects",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -22517,6 +23084,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "decathlonhk",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -22984,6 +23558,13 @@
   },
   {
     "ats": "workable",
+    "slug": "denovo",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "dental-media-corp",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -23088,6 +23669,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "desert-home-care-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -23679,6 +24267,13 @@
   },
   {
     "ats": "workable",
+    "slug": "digi2al-limited",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "digicom-healthcare-solutions",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -23874,6 +24469,13 @@
     "slug": "digital-yalo",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "digital-zone",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -24091,6 +24693,13 @@
   },
   {
     "ats": "workable",
+    "slug": "direct-biologics",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "direct-counsel",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -24229,6 +24838,13 @@
   },
   {
     "ats": "workable",
+    "slug": "discoveryranch-south",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "dispel",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -24294,6 +24910,13 @@
     "slug": "distillersr-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "distributed-coders",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -25524,6 +26147,13 @@
   },
   {
     "ats": "workable",
+    "slug": "duel-dot-c-om",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "duke-corporate-education",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -25634,6 +26264,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "dwf",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -25883,6 +26520,13 @@
   },
   {
     "ats": "workable",
+    "slug": "easyauto",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "easycompanies",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -25948,6 +26592,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ebeacon",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "eberlycollardpr",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -25964,6 +26615,13 @@
     "slug": "ec-electric",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "eca-global",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -27017,6 +27675,13 @@
   },
   {
     "ats": "workable",
+    "slug": "elg-estate-planning",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "eli",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -27066,6 +27731,13 @@
     "slug": "elite-solutions-2",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "elitecaremanagement",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -28342,6 +29014,13 @@
   },
   {
     "ats": "workable",
+    "slug": "eq-equilibrium",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "eqledtech",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -28682,6 +29361,13 @@
   },
   {
     "ats": "workable",
+    "slug": "esr-motor-systems",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "esselenvironmental",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -28692,6 +29378,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "essnova-solutions-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -28706,6 +29399,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "esthetic-finesse-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -28759,6 +29459,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "ethosrecruiter",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -28896,6 +29603,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "europeanwaxcenter",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -29607,6 +30321,13 @@
   },
   {
     "ats": "workable",
+    "slug": "experts-plus",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "explo",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -30007,6 +30728,13 @@
   },
   {
     "ats": "workable",
+    "slug": "fairheat",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "fairing",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -30121,6 +30849,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "fand-f-properties",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -30300,6 +31035,13 @@
   },
   {
     "ats": "workable",
+    "slug": "faro",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "farohealth",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -30378,6 +31120,13 @@
     "slug": "fathom",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "fathom-robotics",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -31240,6 +31989,13 @@
   },
   {
     "ats": "workable",
+    "slug": "first-focus",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "first-intuition",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -31852,6 +32608,13 @@
   },
   {
     "ats": "workable",
+    "slug": "flourishresearch",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "flow-1",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -32209,6 +32972,13 @@
     "slug": "focus-group",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "focus-interpreting",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -32973,6 +33743,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "fpm-global",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -33918,6 +34695,13 @@
   },
   {
     "ats": "workable",
+    "slug": "fusionirx",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "fusionsleep",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -34087,6 +34871,13 @@
   },
   {
     "ats": "workable",
+    "slug": "futuresoft-consulting-inc-2",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "futureverse",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -34217,6 +35008,13 @@
     "slug": "fyxer-ai",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "fzeen-retreats",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -34830,6 +35628,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "genesiscustomercare",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -36168,6 +36973,13 @@
   },
   {
     "ats": "workable",
+    "slug": "goninicom",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "good-people",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -36839,6 +37651,13 @@
   },
   {
     "ats": "workable",
+    "slug": "greece-sothebys-international-realty",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "greekingme",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -37282,6 +38101,13 @@
   },
   {
     "ats": "workable",
+    "slug": "growing-chefs",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "growing-places",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -37494,6 +38320,13 @@
     "slug": "gtmhub-co",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "guardian-properties-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -38057,6 +38890,13 @@
   },
   {
     "ats": "workable",
+    "slug": "harbor-litigation-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "harborlab",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -38151,6 +38991,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "harton-careers",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -39005,6 +39852,13 @@
   },
   {
     "ats": "workable",
+    "slug": "helperheroes",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "helpflow",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -39353,6 +40207,13 @@
     "slug": "high-alpha-innovation",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "high-rise-capital",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -39911,6 +40772,13 @@
   },
   {
     "ats": "workable",
+    "slug": "homebase-5",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "homebuddy",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -40242,6 +41110,13 @@
   },
   {
     "ats": "workable",
+    "slug": "hosting-dot-c-om",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "hostinger",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -40464,6 +41339,13 @@
     "slug": "hrfactory-lithuania",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "hrm-homecare-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -42616,6 +43498,13 @@
   },
   {
     "ats": "workable",
+    "slug": "informedrepricer",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "infostellar",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -42839,6 +43728,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "inner-circle-consulting",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -43698,6 +44594,13 @@
   },
   {
     "ats": "workable",
+    "slug": "intertek",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "interweave",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -43766,6 +44669,13 @@
     "slug": "intralot-sa",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "intrepid-asia",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -43869,6 +44779,13 @@
     "slug": "investly",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "investment-property-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -44157,6 +45074,13 @@
     "slug": "ireckonu",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "irice-and-company",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -57832,9 +58756,23 @@
   },
   {
     "ats": "workable",
+    "slug": "neion-bio",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "nelios",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "nello",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -58116,6 +59054,13 @@
   },
   {
     "ats": "workable",
+    "slug": "neurondotcom",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "neutral-digital",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -58236,10 +59181,24 @@
   },
   {
     "ats": "workable",
+    "slug": "new-horizons-124",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "new-kind",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "new-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -58324,6 +59283,13 @@
     "slug": "newhomestar",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "newmindai",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -58564,6 +59530,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "nh-ross",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -59082,6 +60055,13 @@
   },
   {
     "ats": "workable",
+    "slug": "noon-academy",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "noona-healthcare",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -59205,6 +60185,13 @@
   },
   {
     "ats": "workable",
+    "slug": "north-slope-borough-school-district-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "north-star-care",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -59261,6 +60248,13 @@
     "slug": "northpass",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "northramp",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -59698,6 +60692,13 @@
   },
   {
     "ats": "workable",
+    "slug": "null",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "numa-networks",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -60035,6 +61036,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ocean-infinity",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "ocean-networks",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -60174,6 +61182,13 @@
     "slug": "oculus-health",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "odel",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -60623,6 +61638,13 @@
   },
   {
     "ats": "workable",
+    "slug": "on-the-go-systems",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "onbeam",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -60830,6 +61852,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "oneteam-aviation-marketing",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -61879,6 +62908,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ortushealth",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "orum",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -62055,6 +63091,13 @@
     "slug": "otsae",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "otsmae",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -62363,6 +63406,13 @@
     "slug": "oversee-1",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "overtone-color-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -63009,6 +64059,13 @@
   },
   {
     "ats": "workable",
+    "slug": "pancham-consulting",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pandascore-2",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -63245,6 +64302,13 @@
   },
   {
     "ats": "workable",
+    "slug": "parallaxinnovations",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "parallel-carbon",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -63380,6 +64444,13 @@
     "slug": "park-paving-ltd",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "park-place-finance-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -63536,6 +64607,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "parx-home-health-care",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -63696,6 +64774,13 @@
     "slug": "pathlight",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "pathstone-partners",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -64380,6 +65465,13 @@
   },
   {
     "ats": "workable",
+    "slug": "pensar",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pension-services-corporation-limited",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -64909,6 +66001,13 @@
   },
   {
     "ats": "workable",
+    "slug": "pfl-tech-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pfm-global-fzco",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -65035,6 +66134,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "phg-retail-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -66062,6 +67168,13 @@
   },
   {
     "ats": "workable",
+    "slug": "plaza-healthcare",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "please-assist-me",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -66228,10 +67341,24 @@
   },
   {
     "ats": "workable",
+    "slug": "pm2cm",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pmc",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "pmc-commerce",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -66533,6 +67660,13 @@
     "slug": "poly-ai",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "polymer-capital-japan",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -66894,6 +68028,13 @@
   },
   {
     "ats": "workable",
+    "slug": "practicetek",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "practiv",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -67069,6 +68210,13 @@
     "slug": "premier-aquatics",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "premier-home-health-providers",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -67280,6 +68428,13 @@
     "slug": "prfrostbox-dot-c-om",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "pricagroupcm",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -67534,6 +68689,13 @@
   },
   {
     "ats": "workable",
+    "slug": "pro-med-healthcare-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pro-q",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -67732,6 +68894,13 @@
     "slug": "proficio-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "profile-sw",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -68034,6 +69203,13 @@
   },
   {
     "ats": "workable",
+    "slug": "propertyse",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "properxpm",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -68196,6 +69372,13 @@
   },
   {
     "ats": "workable",
+    "slug": "protofire-14",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "protoio",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -68206,6 +69389,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "provadohealth",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -68681,6 +69871,13 @@
   },
   {
     "ats": "workable",
+    "slug": "pw-charter",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "pxgeo",
     "status": "transient_failure",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -68729,6 +69926,13 @@
     "slug": "q-energy",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "q2impact",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -69580,6 +70784,13 @@
   },
   {
     "ats": "workable",
+    "slug": "radia-inc-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "radial",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -70009,6 +71220,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "raydar",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -70624,6 +71842,13 @@
   },
   {
     "ats": "workable",
+    "slug": "redrice-ventures",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "redspace",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -70634,6 +71859,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "redstone-payment-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -70991,6 +72223,13 @@
   },
   {
     "ats": "workable",
+    "slug": "remotelyhr",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "remotepass",
     "status": "transient_failure",
     "last_probed_at": "1970-01-01T00:00:00.000Z",
@@ -71183,6 +72422,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-06-08T07:15:31.127Z",
     "first_seen_at": "2026-06-08T07:15:31.127Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "resident-advisor",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -71670,6 +72916,13 @@
   },
   {
     "ats": "workable",
+    "slug": "revolution-trucking-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "revolutionai",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -72036,6 +73289,13 @@
     "slug": "ripjar",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "ripple",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -72577,6 +73837,13 @@
   },
   {
     "ats": "workable",
+    "slug": "rogue-industrial-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "roi-hunter",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -72773,6 +74040,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "rotana-hotels",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -74225,6 +75499,13 @@
   },
   {
     "ats": "workable",
+    "slug": "scalingcom",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "scancom",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -74611,6 +75892,13 @@
   },
   {
     "ats": "workable",
+    "slug": "sea-haven-industries",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "seadev",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -74910,6 +76198,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "seed-house-project-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -75589,6 +76884,13 @@
   },
   {
     "ats": "workable",
+    "slug": "seven-7",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "seven-red-lines",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -75799,6 +77101,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "shea-properties-2",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -77072,6 +78381,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "skillshare",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -78635,6 +79951,13 @@
   },
   {
     "ats": "workable",
+    "slug": "sonr",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "sookio",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -78824,6 +80147,13 @@
   },
   {
     "ats": "workable",
+    "slug": "southern-national",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "southern-veterinary-partners",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -78972,6 +80302,13 @@
     "slug": "spaceinch",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "spacemachines",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -79507,6 +80844,13 @@
   },
   {
     "ats": "workable",
+    "slug": "spirit-omega-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "spitfireaudio",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -79688,6 +81032,13 @@
     "slug": "spring-for-creators",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "spring-sleep",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -80455,6 +81806,13 @@
   },
   {
     "ats": "workable",
+    "slug": "staunch",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "stax",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -80513,6 +81871,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "stc-solutions",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -81943,6 +83308,13 @@
   },
   {
     "ats": "workable",
+    "slug": "suppliedtalent",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "supply-chain-management-consulting-llc",
     "status": "transient_failure",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -82607,6 +83979,13 @@
   },
   {
     "ats": "workable",
+    "slug": "system-pavers",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "systematicinc",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -82828,6 +84207,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "tajhr",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -84560,6 +85946,13 @@
   },
   {
     "ats": "workable",
+    "slug": "tgp-international-3",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "tgtn",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -84810,6 +86203,13 @@
   },
   {
     "ats": "workable",
+    "slug": "the-desire-company",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "the-dot-group-2",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -84927,10 +86327,24 @@
   },
   {
     "ats": "workable",
+    "slug": "the-goodkind-co",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "the-gottman-institute",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "the-green-air-group-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -84972,6 +86386,13 @@
   },
   {
     "ats": "workable",
+    "slug": "the-herald-group-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "the-hero-company",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -85002,6 +86423,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "the-human-potential-lab",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -85543,6 +86971,13 @@
   },
   {
     "ats": "workable",
+    "slug": "the-valere-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "the-very-group",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -85981,6 +87416,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "thepodcastapp",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -86490,6 +87932,13 @@
   },
   {
     "ats": "workable",
+    "slug": "three-trader",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "threefivetwo",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -86541,6 +87990,13 @@
     "status": "transient_failure",
     "last_probed_at": "1970-01-01T00:00:00.000Z",
     "first_seen_at": "2026-09-21T08:11:17.368Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "thrive-education-partners",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -86694,6 +88150,20 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "tier3media",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "tierra",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -86965,6 +88435,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "titanium-birch",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -87255,6 +88732,13 @@
   },
   {
     "ats": "workable",
+    "slug": "tomorrowwater",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "tonic",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -87479,6 +88963,13 @@
   },
   {
     "ats": "workable",
+    "slug": "total-resourcing-ltd",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "total-success",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -87624,6 +89115,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "tower-water",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -88164,6 +89662,13 @@
   },
   {
     "ats": "workable",
+    "slug": "treq",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "tresata",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -88368,6 +89873,13 @@
   },
   {
     "ats": "workable",
+    "slug": "triplepointcollective",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "triptease",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -88460,6 +89972,13 @@
     "slug": "trp-infrastructures",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "tru-by-hilton-mckinney",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -89012,6 +90531,13 @@
   },
   {
     "ats": "workable",
+    "slug": "twgai",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "twico",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -89194,6 +90720,13 @@
   },
   {
     "ats": "workable",
+    "slug": "uab-koncernas-sba",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "ubds",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -89332,6 +90865,13 @@
   },
   {
     "ats": "workable",
+    "slug": "ukraine-2-eu",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "ultimate-beauty",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -89375,6 +90915,13 @@
     "slug": "ultramed",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "umaez-llc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -89832,6 +91379,13 @@
     "slug": "united-field-services-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "united-pipeline-systems",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -90424,6 +91978,13 @@
   },
   {
     "ats": "workable",
+    "slug": "us-frame-factory",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "us-liner-company",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -90584,6 +92145,13 @@
   },
   {
     "ats": "workable",
+    "slug": "userwise-services",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "userzoom",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -90617,6 +92185,20 @@
   },
   {
     "ats": "workable",
+    "slug": "usta-new-england",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "ustapnw",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "ustwo",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -90647,6 +92229,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "utilisave-llc-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -90957,6 +92546,13 @@
     "slug": "vanta-diagnostics",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "vantage-search-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -91681,6 +93277,20 @@
   },
   {
     "ats": "workable",
+    "slug": "vertu-agent",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "verustruct",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "vervecoffeeroasters",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -92321,6 +93931,13 @@
   },
   {
     "ats": "workable",
+    "slug": "vision-point-systems-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "visionable-1",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -92459,6 +94076,13 @@
     "slug": "vitabiotics",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "vitae-health-systems",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -92895,6 +94519,13 @@
   },
   {
     "ats": "workable",
+    "slug": "voting-rights-lab",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "vouched",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -93240,6 +94871,13 @@
   },
   {
     "ats": "workable",
+    "slug": "wallstreetquants",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "walnut-unlimited",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -93326,6 +94964,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "warfel-construction",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -93506,6 +95151,13 @@
   },
   {
     "ats": "workable",
+    "slug": "waypointmaine",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "waytowin",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -93629,6 +95281,13 @@
     "status": "transient_failure",
     "last_probed_at": "1970-01-01T00:00:00.000Z",
     "first_seen_at": "2026-09-21T08:11:17.368Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "wealthbridge-financial-group",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -94916,6 +96575,13 @@
   },
   {
     "ats": "workable",
+    "slug": "wingz-global",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "winit",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -95103,6 +96769,13 @@
   },
   {
     "ats": "workable",
+    "slug": "wizcom-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "wizcorp",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -95153,6 +96826,13 @@
     "slug": "wolfandbadger",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "wolfconsulting",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -95685,6 +97365,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "wow-bao",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -97078,6 +98765,13 @@
   },
   {
     "ats": "workable",
+    "slug": "zeus-international",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
+  },
+  {
+    "ats": "workable",
     "slug": "zeya",
     "status": "transient_failure",
     "last_probed_at": "1970-01-01T00:00:00.000Z",
@@ -97095,6 +98789,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-06-29T07:14:37.711Z",
     "first_seen_at": "2026-06-29T07:14:37.711Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "zhejiang-dingli-machinery-co-dot-ltd",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
@@ -97133,6 +98834,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "zinade-tech",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-11-30T12:17:25.335Z"
   },
   {
     "ats": "workable",
