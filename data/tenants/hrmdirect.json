@@ -1541,6 +1541,13 @@
   },
   {
     "ats": "hrmdirect",
+    "slug": "bcpllc",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
+  },
+  {
+    "ats": "hrmdirect",
     "slug": "bct",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
@@ -4439,6 +4446,13 @@
   },
   {
     "ats": "hrmdirect",
+    "slug": "ctlottery",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
+  },
+  {
+    "ats": "hrmdirect",
     "slug": "ctus",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
@@ -6351,10 +6365,24 @@
   },
   {
     "ats": "hrmdirect",
+    "slug": "gilmour",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
+  },
+  {
+    "ats": "hrmdirect",
     "slug": "girlswhocode",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
     "first_seen_at": "2026-06-09T01:32:22.463Z"
+  },
+  {
+    "ats": "hrmdirect",
+    "slug": "glassworkslondon",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
   },
   {
     "ats": "hrmdirect",
@@ -8799,6 +8827,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
     "first_seen_at": "2026-06-15T08:39:48.619Z"
+  },
+  {
+    "ats": "hrmdirect",
+    "slug": "lmsunitedanh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
   },
   {
     "ats": "hrmdirect",
@@ -13024,6 +13059,13 @@
   },
   {
     "ats": "hrmdirect",
+    "slug": "servcorphr",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
+  },
+  {
+    "ats": "hrmdirect",
     "slug": "servpro",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
@@ -15103,6 +15145,13 @@
   },
   {
     "ats": "hrmdirect",
+    "slug": "ues",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
+  },
+  {
+    "ats": "hrmdirect",
     "slug": "uesinc",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
@@ -15444,6 +15493,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
     "first_seen_at": "2026-06-09T01:32:22.463Z"
+  },
+  {
+    "ats": "hrmdirect",
+    "slug": "veg-group",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
   },
   {
     "ats": "hrmdirect",
@@ -15913,6 +15969,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:03:13.463Z",
     "first_seen_at": "2026-06-09T01:32:22.463Z"
+  },
+  {
+    "ats": "hrmdirect",
+    "slug": "wedgwood",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:47.602Z",
+    "first_seen_at": "2026-12-21T09:38:30.168Z"
   },
   {
     "ats": "hrmdirect",

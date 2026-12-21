@@ -267,6 +267,13 @@
   },
   {
     "ats": "factorial",
+    "slug": "aurenconsultoria",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:51.076Z",
+    "first_seen_at": "2026-12-21T09:38:31.666Z"
+  },
+  {
+    "ats": "factorial",
     "slug": "auxilio",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:00:00.675Z"
@@ -1680,6 +1687,13 @@
   },
   {
     "ats": "factorial",
+    "slug": "lavanderiaaurora",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:51.076Z",
+    "first_seen_at": "2026-12-21T09:38:31.666Z"
+  },
+  {
+    "ats": "factorial",
     "slug": "lefeuvre-immobilier",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:00.675Z"
@@ -2508,6 +2522,13 @@
     "slug": "studio14",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:00.675Z"
+  },
+  {
+    "ats": "factorial",
+    "slug": "studioakama",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:51.076Z",
+    "first_seen_at": "2026-12-21T09:38:31.666Z"
   },
   {
     "ats": "factorial",

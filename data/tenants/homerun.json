@@ -1081,6 +1081,13 @@
   },
   {
     "ats": "homerun",
+    "slug": "boat-bike-tours",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:28.190Z",
+    "first_seen_at": "2026-12-21T09:38:21.502Z"
+  },
+  {
+    "ats": "homerun",
     "slug": "bodyandfit",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:13.201Z"
@@ -2908,6 +2915,13 @@
   },
   {
     "ats": "homerun",
+    "slug": "een-podcast-over-media",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:28.190Z",
+    "first_seen_at": "2026-12-21T09:38:21.502Z"
+  },
+  {
+    "ats": "homerun",
     "slug": "effectgroep",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:13.201Z"
@@ -4097,6 +4111,13 @@
     "slug": "groenwest",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:13.201Z"
+  },
+  {
+    "ats": "homerun",
+    "slug": "ground-truth-solutions",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:28.190Z",
+    "first_seen_at": "2026-12-21T09:38:21.502Z"
   },
   {
     "ats": "homerun",
@@ -9964,6 +9985,13 @@
   },
   {
     "ats": "homerun",
+    "slug": "thermaflex",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:28.190Z",
+    "first_seen_at": "2026-12-21T09:38:21.502Z"
+  },
+  {
+    "ats": "homerun",
     "slug": "thesio-debilt",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:13.201Z"
@@ -10729,6 +10757,13 @@
     "slug": "vanmoof",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:00:13.201Z"
+  },
+  {
+    "ats": "homerun",
+    "slug": "vantunen",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:28.190Z",
+    "first_seen_at": "2026-12-21T09:38:21.502Z"
   },
   {
     "ats": "homerun",

@@ -30277,6 +30277,13 @@
   },
   {
     "ats": "workable",
+    "slug": "expansioninternationalgroup",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "expedite-commerce",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -31620,6 +31627,13 @@
   },
   {
     "ats": "workable",
+    "slug": "figma",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "figure8",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -31763,6 +31777,13 @@
     "slug": "findmypast",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "findpickle",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -33116,6 +33137,13 @@
   },
   {
     "ats": "workable",
+    "slug": "foodplus-sa",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "foodrevolution",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -33234,6 +33262,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "foresight-works",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -33857,6 +33892,13 @@
   },
   {
     "ats": "workable",
+    "slug": "frazer-nash-15",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "freckle",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -34463,6 +34505,13 @@
   },
   {
     "ats": "workable",
+    "slug": "full-focus",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "full-funnel-growth",
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
@@ -34492,6 +34541,13 @@
     "slug": "fullmind",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "fullscalelearning",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -35083,6 +35139,13 @@
   },
   {
     "ats": "workable",
+    "slug": "galah-cyber",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "galapagos-conservancy",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -35105,6 +35168,13 @@
     "slug": "gallagherhhs",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "gallo-mechanical-1",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -35729,6 +35799,13 @@
   },
   {
     "ats": "workable",
+    "slug": "genvax-technologies",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "genvax-technologies-inc",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
@@ -36300,6 +36377,13 @@
     "slug": "ginetta",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "giorgio-armani",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -36893,6 +36977,13 @@
     "slug": "goldair-handling-s-dot-a",
     "status": "dead",
     "last_probed_at": "2026-04-28T19:42:37.880Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "goldbergh",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -37534,6 +37625,13 @@
   },
   {
     "ats": "workable",
+    "slug": "grapple-law",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "grasp-tech",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -38119,6 +38217,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "growth-digital-agency",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",
@@ -38974,6 +39079,13 @@
   },
   {
     "ats": "workable",
+    "slug": "harrison",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
+  },
+  {
+    "ats": "workable",
     "slug": "harrison-school-of-music",
     "status": "live",
     "last_probed_at": "2026-06-04T23:55:00.000Z"
@@ -39231,6 +39343,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-05-01T14:35:14.534Z",
     "first_seen_at": "2026-05-01T14:35:14.534Z"
+  },
+  {
+    "ats": "workable",
+    "slug": "headworks-inc",
+    "status": "transient_failure",
+    "last_probed_at": "1970-01-01T00:00:00.000Z",
+    "first_seen_at": "2026-12-21T09:39:15.587Z"
   },
   {
     "ats": "workable",

@@ -1795,6 +1795,17 @@
   },
   {
     "ats": "workday",
+    "slug": "ally",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "ally.wd1.myworkdayjobs.com",
+      "site": "Ally"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "almatis",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -4753,6 +4764,17 @@
     "metadata": {
       "host": "bcbsnj.wd5.myworkdayjobs.com",
       "site": "hc"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "bcbsri",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "bcbsri.wd1.myworkdayjobs.com",
+      "site": "BCBSRICareers"
     }
   },
   {
@@ -9864,6 +9886,17 @@
   },
   {
     "ats": "workday",
+    "slug": "conning",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "conning.wd503.myworkdayjobs.com",
+      "site": "conningcareers"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "connorgp",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -14765,6 +14798,17 @@
     "last_probed_at": "2026-12-14T17:59:59.052Z",
     "metadata": {
       "host": "firstacceptance.wd5.myworkdayjobs.com"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "firstadvantage",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "firstadvantage.wd5.myworkdayjobs.com",
+      "site": "FirstAdvantage"
     }
   },
   {
@@ -20512,6 +20556,17 @@
   },
   {
     "ats": "workday",
+    "slug": "interpublic",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "interpublic.wd5.myworkdayjobs.com",
+      "site": "OMC"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "intersectent",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -22412,6 +22467,17 @@
     "metadata": {
       "host": "latitudefinancial.wd3.myworkdayjobs.com",
       "site": "careers"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "latticesemi",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "latticesemi.wd5.myworkdayjobs.com",
+      "site": "latticesemiconductorscareers"
     }
   },
   {
@@ -27995,6 +28061,17 @@
   },
   {
     "ats": "workday",
+    "slug": "nutexhealth",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "nutexhealth.wd503.myworkdayjobs.com",
+      "site": "nutexhealthcareers"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "nutrabolt",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -31787,6 +31864,17 @@
   },
   {
     "ats": "workday",
+    "slug": "qnity",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "qnity.wd503.myworkdayjobs.com",
+      "site": "Jobs"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "qtsdatacenters",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -33064,6 +33152,16 @@
     "metadata": {
       "host": "ritehite.wd12.myworkdayjobs.com",
       "site": "RHH"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "rituals",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "rituals.wd3.myworkdayjobs.com"
     }
   },
   {
@@ -36279,6 +36377,17 @@
   },
   {
     "ats": "workday",
+    "slug": "southland",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "southland.wd504.myworkdayjobs.com",
+      "site": "External"
+    }
+  },
+  {
+    "ats": "workday",
     "slug": "southshorehealth",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:59.052Z",
@@ -37355,6 +37464,17 @@
     "metadata": {
       "host": "sundyne.wd5.myworkdayjobs.com",
       "site": "SundyneCareersSite"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "sunflowermanagement",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "sunflowermanagement.wd502.myworkdayjobs.com",
+      "site": "Leonardo_Hotels_Career"
     }
   },
   {
@@ -42949,6 +43069,17 @@
     "metadata": {
       "host": "williams.wd5.myworkdayjobs.com",
       "site": "External"
+    }
+  },
+  {
+    "ats": "workday",
+    "slug": "wilsonbank",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.961Z",
+    "first_seen_at": "2026-12-21T09:38:22.530Z",
+    "metadata": {
+      "host": "wilsonbank.wd504.myworkdayjobs.com",
+      "site": "WBT_External"
     }
   },
   {

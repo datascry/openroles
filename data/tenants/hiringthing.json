@@ -1198,6 +1198,13 @@
   },
   {
     "ats": "hiringthing",
+    "slug": "femmpro-ob-gyn",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:37.768Z",
+    "first_seen_at": "2026-12-21T09:38:21.489Z"
+  },
+  {
+    "ats": "hiringthing",
     "slug": "ferris-genomics-inc",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:00:48.757Z",

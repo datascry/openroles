@@ -20,6 +20,13 @@
   },
   {
     "ats": "csod",
+    "slug": "aagtraining",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.489Z",
+    "first_seen_at": "2026-12-21T09:39:01.731Z"
+  },
+  {
+    "ats": "csod",
     "slug": "aak",
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:00.553Z"
@@ -89,6 +96,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:00.553Z",
     "first_seen_at": "2026-05-01T14:35:14.532Z"
+  },
+  {
+    "ats": "csod",
+    "slug": "academy-hafele",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.489Z",
+    "first_seen_at": "2026-12-21T09:39:01.731Z"
   },
   {
     "ats": "csod",
@@ -11031,6 +11045,13 @@
   },
   {
     "ats": "csod",
+    "slug": "stanford",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.489Z",
+    "first_seen_at": "2026-12-21T09:39:01.731Z"
+  },
+  {
+    "ats": "csod",
     "slug": "starportal",
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:00.553Z",
@@ -11930,6 +11951,13 @@
   },
   {
     "ats": "csod",
+    "slug": "travelprofessionals",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.489Z",
+    "first_seen_at": "2026-12-21T09:39:01.731Z"
+  },
+  {
+    "ats": "csod",
     "slug": "trc",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:00:00.553Z"
@@ -12557,6 +12585,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:00:00.553Z",
     "first_seen_at": "2026-05-01T14:35:14.532Z"
+  },
+  {
+    "ats": "csod",
+    "slug": "utsw",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.489Z",
+    "first_seen_at": "2026-12-21T09:39:01.731Z"
   },
   {
     "ats": "csod",

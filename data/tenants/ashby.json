@@ -235,6 +235,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "aarden",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "aaron-school",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -480,6 +487,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "adc",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "adclear",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -618,6 +632,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "agentdynamics",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "agentio",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -651,6 +672,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "agon",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "agora",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -666,6 +694,13 @@
     "slug": "agrigistics",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "aiand",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -1096,6 +1131,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "alterra-labs",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "altimate",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -1188,6 +1230,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "americanadvanced",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -1456,6 +1505,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "answerthis",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "antaiventures",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -1645,6 +1701,13 @@
     "slug": "applied-behavioral-services",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "appliedgeometry",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -1917,6 +1980,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "ariesglobal",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "arini",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -1946,6 +2016,13 @@
     "slug": "arlo",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "armadin",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -1987,6 +2064,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "arsenals",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -2157,6 +2241,13 @@
     "slug": "assured",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "assured-health",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -2422,6 +2513,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "aufinity-group",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "aufinity-group-gmbh",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -2503,6 +2601,13 @@
     "slug": "aurorasolar",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "austinsensing",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -3090,6 +3195,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "beforepay",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "believer",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -3123,6 +3235,13 @@
     "slug": "benchling",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "benchsci",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -3210,6 +3329,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "beyondsoft",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "beyondsports",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -3232,6 +3358,13 @@
     "slug": "biconomy",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "bidgely-inc",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -3304,6 +3437,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "biobox",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "biofire",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -3331,6 +3471,13 @@
     "slug": "birdie",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "birdwood",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -3400,6 +3547,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-11-30T12:17:23.107Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "black-mountain-dynamics",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -3706,6 +3860,20 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-08T07:15:41.702Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "boltz",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "bondora",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -4627,6 +4795,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "cello",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "cellular-intelligence",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -4863,6 +5038,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "chartis",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "chatbase",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -4958,6 +5140,13 @@
     "slug": "cinder",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "cint",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -5495,6 +5684,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "codio",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "coefficientgiving",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -5864,6 +6060,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "conduitintelligence",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "conetic-group",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -6078,6 +6281,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "coprod",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "coral",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -6138,6 +6348,13 @@
     "slug": "coris",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "corridian",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -6424,6 +6641,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "crux",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "cruxclimate",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -6582,6 +6806,13 @@
     "slug": "cylinderhealth",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "cypherpunk",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -7128,6 +7359,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "designrulesco",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "designworkstalent",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -7270,6 +7508,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "diode",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "directive",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -7354,6 +7599,20 @@
   },
   {
     "ats": "ashby",
+    "slug": "dmodel",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "dnsfilter",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "docebo",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -7391,6 +7650,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "doctoralia-mexico",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -7572,6 +7838,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "driva",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "drogue",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -7602,6 +7875,13 @@
     "slug": "dstlry",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "dtact",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -7766,6 +8046,13 @@
     "slug": "easygenerator",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "easysoft",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -8738,6 +9025,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "f7d8749a-72d6-407c-bf98-292ea630c73a",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "fab2",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -9261,6 +9555,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "first-bite",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -9963,6 +10264,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "frontify",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "fronzafrancis",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -10490,6 +10798,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-05-01T14:32:30.881Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "getsquire",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -11121,10 +11436,24 @@
   },
   {
     "ats": "ashby",
+    "slug": "growetalents",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "growfig",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-11-30T12:17:23.107Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "growly",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -11753,6 +12082,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "hex",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "hexa",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -12025,6 +12361,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "hone",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "honeybook",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -12073,6 +12416,13 @@
     "slug": "hopper",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "hopper-inference",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -12250,6 +12600,13 @@
     "slug": "humatahealth",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "huskeys",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -12859,6 +13216,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "interface-ai",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "interplay",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -12869,6 +13233,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-05-01T14:32:30.881Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "interview-kickstart",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -13013,6 +13384,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "ironstead",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "irreducible",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -13041,6 +13419,13 @@
     "slug": "italic",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "iterable",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -13502,6 +13887,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "kaluza",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "kamiwaza",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -13595,6 +13987,13 @@
     "slug": "kernel",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "kertos",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -14157,6 +14556,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "lance",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "lancedb",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -14191,6 +14597,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-05-01T14:32:30.881Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "lanternhq",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -14879,6 +15292,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "liveramp-inc",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "livinghr",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -14946,6 +15366,20 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-29T07:14:24.106Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "longtail-technologies",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "loop-earplugs",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -15163,6 +15597,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-05-01T14:32:30.881Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "lunon",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -15412,6 +15853,13 @@
     "slug": "mako",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "mandl",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -15829,6 +16277,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "mediatech",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "medicircle",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -16047,6 +16502,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "mesh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "meshcapade",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -16213,6 +16675,13 @@
     "slug": "miashare",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "microagi",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -16417,6 +16886,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "mistral",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "miter",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -16483,6 +16959,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-29T07:14:24.106Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "modern-industrials",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -16757,6 +17240,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "mossrobotics",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "motherduck",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -16898,6 +17388,13 @@
     "slug": "museapp",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "mustardseed",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -17311,6 +17808,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "netholabs",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "netic",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -17613,6 +18117,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "noeri",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "noetica",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -17671,10 +18182,24 @@
   },
   {
     "ats": "ashby",
+    "slug": "nopillo",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "nord-security",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-08-31T08:53:44.620Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "norm",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -18164,6 +18689,13 @@
     "slug": "oh",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "ohr",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -18779,6 +19311,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "othram",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "oumi",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -18910,6 +19449,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "owkin",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "owner",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -19007,6 +19553,13 @@
     "slug": "pahdo",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "paid",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -19369,6 +19922,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "patronus",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "patternlabs",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -19430,6 +19990,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-08T07:15:41.702Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "paymentology",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -20057,6 +20624,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "plasma-industries",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "plasmidsaurus",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -20411,6 +20985,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "policylift",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "poliigon",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -20456,6 +21037,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "pomelo-care",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "pomeloinc",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -20497,6 +21085,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-08-31T08:53:44.620Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "poseidonaero",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -21032,6 +21627,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "prudentia-sciences",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "prysm",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -21252,6 +21854,13 @@
     "slug": "quantum",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "quantumdiamonds",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -21655,6 +22264,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "reap",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "rebar",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -21671,6 +22287,13 @@
     "slug": "rebel-space-technologies",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "rebuild",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -21834,6 +22457,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "refractal",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "reframesystems",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -21928,6 +22558,13 @@
     "slug": "reliable-robotics",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "remanence",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -22136,6 +22773,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-08T07:15:41.702Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "resonance",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -22918,6 +23562,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "sail",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "sailia",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -23193,6 +23844,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "scaffold",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "scalar",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -23287,6 +23945,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-05-01T14:32:30.881Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "scorewarrior",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -23451,6 +24116,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "secureaiproject",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "securebio",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -23526,6 +24198,13 @@
     "slug": "sellfire",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "semaloop",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -23657,6 +24336,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "sequencing",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "sequoia",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -23754,6 +24440,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "sfdata",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "sfg20",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -23798,6 +24491,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "share",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "sharedcontextlab",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -23822,6 +24522,13 @@
     "slug": "shepherd",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "shield",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -24163,6 +24870,20 @@
   },
   {
     "ats": "ashby",
+    "slug": "sketchpro",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "skiffra",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "skiffra-ai",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -24201,6 +24922,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-08T07:15:41.702Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "skr-reisen",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -24627,6 +25355,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "sophos",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "sorare",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -24636,6 +25371,13 @@
     "slug": "sorcerer",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "soris",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -24890,6 +25632,13 @@
     "slug": "spikelabs",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "spinorenergy",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -25323,6 +26072,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "stic",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "stickermule",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -25366,6 +26122,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-08-31T08:53:44.620Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "story",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -25643,6 +26406,13 @@
     "slug": "sunset",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "supa-uk",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -26075,6 +26845,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "tactiliarobotics",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "tactiq",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -26085,6 +26862,13 @@
     "slug": "tacto",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "tae-power-solutions",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -26110,6 +26894,13 @@
     "slug": "tailwind",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "tailwindcare",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -26491,6 +27282,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "temporal",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "tenderly",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -26576,6 +27374,13 @@
     "slug": "teraswitch",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "tereina",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -26695,10 +27500,24 @@
   },
   {
     "ats": "ashby",
+    "slug": "tetsuwan",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "textla",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-29T07:14:24.106Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "textlayer",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -26994,10 +27813,24 @@
   },
   {
     "ats": "ashby",
+    "slug": "thrivo-wealth",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "thumbtack",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-06-29T07:14:24.106Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "thundercompute",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -27600,6 +28433,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "true-talent-solutions-partners",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "truecircle",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -27730,6 +28570,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "tunnl",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -27873,6 +28720,13 @@
     "slug": "udisc",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "uforce",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -28082,6 +28936,13 @@
     "slug": "unwrap",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "up",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -28351,6 +29212,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "variance",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "variant-fund",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -28530,6 +29398,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "verne",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "versemedical",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -28565,6 +29440,13 @@
     "slug": "verto",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "verustruct",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -29068,6 +29950,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "wakefield",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "wallbit",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
@@ -29220,6 +30109,13 @@
   },
   {
     "ats": "ashby",
+    "slug": "weave-os",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
     "slug": "weaviate",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
@@ -29229,6 +30125,13 @@
     "slug": "webai",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "webflow",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -29380,6 +30283,13 @@
     "slug": "widgetfactory",
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "wildfireenergy",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -29586,6 +30496,20 @@
     "slug": "wokelo-ai",
     "status": "dead",
     "last_probed_at": "2026-12-14T17:59:53.774Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "wolfjaw-careers",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "wonderful",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",
@@ -30125,6 +31049,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T17:59:53.774Z",
     "first_seen_at": "2026-09-21T08:11:34.661Z"
+  },
+  {
+    "ats": "ashby",
+    "slug": "zerohomes",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:53.422Z",
+    "first_seen_at": "2026-12-21T09:38:22.767Z"
   },
   {
     "ats": "ashby",

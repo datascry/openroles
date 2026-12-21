@@ -470,6 +470,13 @@
   },
   {
     "ats": "applitrack",
+    "slug": "almont",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
+  },
+  {
+    "ats": "applitrack",
     "slug": "alpineschool",
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
@@ -579,6 +586,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-03T22:22:19.827Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "andersonk12",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",
@@ -2546,6 +2560,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-06T06:55:01.516Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "buenaschools",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",
@@ -4846,6 +4867,13 @@
   },
   {
     "ats": "applitrack",
+    "slug": "ctec",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
+  },
+  {
+    "ats": "applitrack",
     "slug": "ctreg14",
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
@@ -5928,6 +5956,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-03T22:22:19.827Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "delhischools",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",
@@ -10131,6 +10166,13 @@
   },
   {
     "ats": "applitrack",
+    "slug": "hearneisd",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
+  },
+  {
+    "ats": "applitrack",
     "slug": "heartlandaea",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
@@ -10520,6 +10562,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-06T06:55:01.516Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "hollisterschools",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",
@@ -12438,6 +12487,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-06T06:55:01.516Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "lapeercisd",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",
@@ -15067,6 +15123,13 @@
   },
   {
     "ats": "applitrack",
+    "slug": "mtnboces",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
+  },
+  {
+    "ats": "applitrack",
     "slug": "mtoliveboe",
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
@@ -16460,6 +16523,13 @@
   },
   {
     "ats": "applitrack",
+    "slug": "nvcs",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
+  },
+  {
+    "ats": "applitrack",
     "slug": "nvmcsd",
     "status": "live",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
@@ -17696,6 +17766,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:04:18.799Z",
     "first_seen_at": "2026-07-03T22:22:19.827Z"
+  },
+  {
+    "ats": "applitrack",
+    "slug": "pennsville",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:29.597Z",
+    "first_seen_at": "2026-12-21T09:38:21.976Z"
   },
   {
     "ats": "applitrack",

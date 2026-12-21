@@ -918,6 +918,13 @@
   },
   {
     "ats": "jibeapply",
+    "slug": "principal",
+    "status": "transient_failure",
+    "last_probed_at": "2026-12-21T09:54:16.896Z",
+    "first_seen_at": "2026-12-21T09:38:56.688Z"
+  },
+  {
+    "ats": "jibeapply",
     "slug": "promega",
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:24.203Z",
@@ -929,6 +936,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:24.203Z",
     "first_seen_at": "2026-07-03T22:21:54.806Z"
+  },
+  {
+    "ats": "jibeapply",
+    "slug": "qatarenergy",
+    "status": "transient_failure",
+    "last_probed_at": "2026-12-21T09:54:16.896Z",
+    "first_seen_at": "2026-12-21T09:38:56.688Z"
   },
   {
     "ats": "jibeapply",

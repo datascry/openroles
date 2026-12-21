@@ -1191,6 +1191,13 @@
   },
   {
     "ats": "applicantpool",
+    "slug": "centurylighting",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.452Z",
+    "first_seen_at": "2026-12-21T09:38:23.128Z"
+  },
+  {
+    "ats": "applicantpool",
     "slug": "certipayjobs",
     "status": "live",
     "last_probed_at": "2026-12-14T18:01:52.841Z",
@@ -3432,6 +3439,13 @@
   },
   {
     "ats": "applicantpool",
+    "slug": "jchosp",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.452Z",
+    "first_seen_at": "2026-12-21T09:38:23.128Z"
+  },
+  {
+    "ats": "applicantpool",
     "slug": "jcijobs",
     "status": "live",
     "last_probed_at": "2026-12-14T18:01:52.841Z",
@@ -4563,6 +4577,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:01:52.841Z",
     "first_seen_at": "2026-07-06T20:36:10.396Z"
+  },
+  {
+    "ats": "applicantpool",
+    "slug": "nefginc",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:47.452Z",
+    "first_seen_at": "2026-12-21T09:38:23.128Z"
   },
   {
     "ats": "applicantpool",

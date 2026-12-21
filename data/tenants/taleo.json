@@ -266,6 +266,13 @@
   },
   {
     "ats": "taleo",
+    "slug": "aa190",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:58.550Z",
+    "first_seen_at": "2026-12-21T09:38:26.411Z"
+  },
+  {
+    "ats": "taleo",
     "slug": "aa193",
     "status": "live",
     "last_probed_at": "2026-12-14T18:00:23.446Z"
@@ -11415,6 +11422,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:00:23.446Z",
     "first_seen_at": "2026-05-01T14:35:14.620Z"
+  },
+  {
+    "ats": "taleo",
+    "slug": "tas-starbucks",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:53:58.550Z",
+    "first_seen_at": "2026-12-21T09:38:26.411Z"
   },
   {
     "ats": "taleo",

@@ -157,6 +157,13 @@
   },
   {
     "ats": "personio",
+    "slug": "7education",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "7learnings",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -199,6 +206,13 @@
     "slug": "aam2core-holding-ag",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "aap-joints-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -339,6 +353,13 @@
     "slug": "acto",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "acture-germany",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -677,9 +698,23 @@
   },
   {
     "ats": "personio",
+    "slug": "airbornstudios",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "airhubaviation",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "airinotecgmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -917,6 +952,13 @@
   },
   {
     "ats": "personio",
+    "slug": "ambifoxgmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "ameli-zurich",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -956,6 +998,13 @@
     "slug": "amplimind",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "amrehn",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -1109,6 +1158,13 @@
   },
   {
     "ats": "personio",
+    "slug": "apexai",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "apfelwerk",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -1237,6 +1293,20 @@
   },
   {
     "ats": "personio",
+    "slug": "argon-co-deutschland",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "argonandcodach",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "argonauten",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -1350,6 +1420,13 @@
     "slug": "askui-gmbh",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "asrodent",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -1491,6 +1568,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "auretas",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -1658,6 +1742,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "avethera",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -1842,6 +1933,13 @@
   },
   {
     "ats": "personio",
+    "slug": "bachert-partner-1",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "backpackertrail",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -1864,6 +1962,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-09-21T08:11:19.217Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "bandainamcomobile",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -1976,6 +2081,13 @@
   },
   {
     "ats": "personio",
+    "slug": "baupal-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "baus-baut",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -2043,6 +2155,20 @@
   },
   {
     "ats": "personio",
+    "slug": "beaphar",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "beatsquares",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "beauty-mates-gmbh",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -2093,6 +2219,13 @@
   },
   {
     "ats": "personio",
+    "slug": "beijerref",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "bekafinance-1",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -2137,10 +2270,24 @@
   },
   {
     "ats": "personio",
+    "slug": "berlin-bytes",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "berlin-space-technologies",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "berlinerkaffeeroesterei",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -2179,6 +2326,13 @@
     "slug": "bestconnect",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "bestebank",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -2613,6 +2767,13 @@
   },
   {
     "ats": "personio",
+    "slug": "box2bit",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "boyens-medien",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -2692,6 +2853,13 @@
     "slug": "briink",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "briloner-bulgaria",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -2910,6 +3078,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "bytesource",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -3184,6 +3359,13 @@
   },
   {
     "ats": "personio",
+    "slug": "ccv-deutschland-gmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "cdi-italia-srl",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -3256,6 +3438,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "cflox-gmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -3644,6 +3833,13 @@
   },
   {
     "ats": "personio",
+    "slug": "codegaia",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "codegaiagmbh",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -3759,6 +3955,13 @@
   },
   {
     "ats": "personio",
+    "slug": "communardo",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "communardo-netherlands",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -3790,6 +3993,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "competenzwerkstattberuf",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -3995,6 +4205,13 @@
   },
   {
     "ats": "personio",
+    "slug": "cosine",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "cosmonauts-kings",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -4109,6 +4326,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "cremers-und-partner",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -4255,6 +4479,13 @@
     "slug": "cubos",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "cubosgroup",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -4493,6 +4724,13 @@
   },
   {
     "ats": "personio",
+    "slug": "deag-deutsche-entertainment-ag",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "dealstack",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -4538,6 +4776,13 @@
     "slug": "deepspin-gmbh",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "degould",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -4651,6 +4896,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "deromein-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -4843,6 +5095,13 @@
   },
   {
     "ats": "personio",
+    "slug": "digital-loop",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "digital-smile-design",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -4908,6 +5167,13 @@
   },
   {
     "ats": "personio",
+    "slug": "dishdigital",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "diusframi",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -4931,6 +5197,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "dm-financial",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5019,6 +5292,13 @@
     "slug": "dornier-group",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "dornier-seawings-gmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5133,6 +5413,13 @@
     "slug": "drivetech-fahrversuch",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "drkkreisverbandunnaev",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5292,6 +5579,20 @@
   },
   {
     "ats": "personio",
+    "slug": "eb2",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ebbinghaus-verbund",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "ebbtron",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -5307,6 +5608,13 @@
     "slug": "ebike4delivery",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ebx-technologies",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5331,6 +5639,13 @@
     "slug": "ecixgroup",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ecocert-deutschland-gmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5376,6 +5691,20 @@
     "slug": "ecosia",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ecovacs-europe-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ecovium",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5440,6 +5769,13 @@
     "slug": "edubites-gmbh",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "education-partners",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5650,6 +5986,13 @@
   },
   {
     "ats": "personio",
+    "slug": "emberox-it",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "emedicals-healthtech-gmbh",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -5734,6 +6077,20 @@
     "slug": "endlessindustries",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "energieversum",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "energy-infrastructure-partners-ag",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5863,6 +6220,20 @@
   },
   {
     "ats": "personio",
+    "slug": "epi-use",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "epitometx",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "eppowergrit",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -5925,6 +6296,13 @@
   },
   {
     "ats": "personio",
+    "slug": "ercsystem",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "erlerundpless",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -5932,10 +6310,24 @@
   },
   {
     "ats": "personio",
+    "slug": "erles",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "erni",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ernw",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5954,6 +6346,13 @@
     "slug": "eschbach",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "eseki-sal",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -5987,6 +6386,13 @@
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-09-21T08:11:19.217Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "esurance",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -6137,6 +6543,13 @@
   },
   {
     "ats": "personio",
+    "slug": "everycarbon",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "evidentiq",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -6209,6 +6622,13 @@
     "slug": "examion-gmbh-center-benelux",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "exccon",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -6451,6 +6871,13 @@
     "slug": "feld-m",
     "status": "live",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "feldhaus-installation",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -6846,6 +7273,13 @@
   },
   {
     "ats": "personio",
+    "slug": "forliance-gmbh-1",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "formitable",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -7046,6 +7480,13 @@
   },
   {
     "ats": "personio",
+    "slug": "fuljoyment-ag",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "fundacionjimb",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -7100,6 +7541,13 @@
     "slug": "g-s-b",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "gambit",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -7198,6 +7646,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "gemesys",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -7754,6 +8209,13 @@
   },
   {
     "ats": "personio",
+    "slug": "gt-gastech",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "gtu",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -8044,6 +8506,13 @@
   },
   {
     "ats": "personio",
+    "slug": "heinekingmedia",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "heinstadt-reiss-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -8088,6 +8557,13 @@
   },
   {
     "ats": "personio",
+    "slug": "hellohola",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "helloinside",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -8103,6 +8579,13 @@
     "slug": "herdify",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "hero",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -8280,6 +8763,13 @@
     "slug": "hms-networks",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "hoell-office-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -8509,6 +8999,13 @@
   },
   {
     "ats": "personio",
+    "slug": "hsenergiesysteme",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "hseq",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -8663,6 +9160,13 @@
     "slug": "iam-cloud",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "ibidi-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -9001,6 +9505,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-09-21T08:11:19.217Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "innofreight",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -9472,6 +9983,13 @@
   },
   {
     "ats": "personio",
+    "slug": "jinx-music",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "jobleads",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -9529,10 +10047,24 @@
   },
   {
     "ats": "personio",
+    "slug": "joviva",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "juit",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-09-21T08:11:19.217Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "julius-koch",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -9647,6 +10179,13 @@
   },
   {
     "ats": "personio",
+    "slug": "kaiserwetter",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "kaleidos",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -9689,6 +10228,13 @@
   },
   {
     "ats": "personio",
+    "slug": "karrieretutor-de",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "katkin",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -9711,6 +10257,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-06-08T07:15:28.481Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "kbht",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -9818,6 +10371,13 @@
   },
   {
     "ats": "personio",
+    "slug": "kintai",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "kinzen",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -9897,6 +10457,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "kml",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -9986,6 +10553,20 @@
     "slug": "komon",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "komtax",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "konrad-technologies",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -10322,6 +10903,13 @@
   },
   {
     "ats": "personio",
+    "slug": "leafworks-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "leaningtechnologies",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -10392,6 +10980,13 @@
   },
   {
     "ats": "personio",
+    "slug": "legrom",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "leitspalt",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -10441,6 +11036,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "lethegmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -10665,6 +11267,13 @@
   },
   {
     "ats": "personio",
+    "slug": "livo-technologies",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "livory-group",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -10726,6 +11335,13 @@
   },
   {
     "ats": "personio",
+    "slug": "logicc",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "logsta",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -10750,9 +11366,23 @@
   },
   {
     "ats": "personio",
+    "slug": "loooks",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "looping-communications",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "loospartner",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -10805,6 +11435,13 @@
     "slug": "lucke-edv",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "luckt",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -10891,6 +11528,20 @@
     "slug": "luqel-water",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "lush",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "lwlcom",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -10992,6 +11643,13 @@
     "slug": "maharishi-foundation",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "mai-group",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -11186,6 +11844,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "mateo",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -11593,6 +12258,13 @@
   },
   {
     "ats": "personio",
+    "slug": "milchundmehr",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "milestone",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -11622,6 +12294,13 @@
     "slug": "mind-prevention-ggmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "mindeight",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -11818,6 +12497,13 @@
   },
   {
     "ats": "personio",
+    "slug": "mondu",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "moneroconsulting",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -11959,6 +12645,13 @@
     "slug": "mrge",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "msb",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -12181,6 +12874,13 @@
   },
   {
     "ats": "personio",
+    "slug": "navera",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "nbrx",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -12229,6 +12929,13 @@
     "slug": "nedstar",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "neofonie-gmbh-1",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -12361,6 +13068,13 @@
   },
   {
     "ats": "personio",
+    "slug": "neuromedex-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "new-soul-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -12395,6 +13109,13 @@
     "slug": "nexaris",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "nexburg-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -12528,6 +13249,13 @@
   },
   {
     "ats": "personio",
+    "slug": "nirx",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "nishcom",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -12551,6 +13279,13 @@
     "slug": "nlc",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "nnz",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -12667,6 +13402,13 @@
     "slug": "novocarbo-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "noxtua",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -13419,9 +14161,23 @@
   },
   {
     "ats": "personio",
+    "slug": "parasol",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "parkos",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "parkstory",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -13561,6 +14317,13 @@
   },
   {
     "ats": "personio",
+    "slug": "peratera",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "perelyn",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -13590,6 +14353,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "pets-deli",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -13771,6 +14541,13 @@
   },
   {
     "ats": "personio",
+    "slug": "plenit",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "plentyone",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -13799,6 +14576,13 @@
     "slug": "plusnet-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "pluta-rechtsanwalts-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -13847,6 +14631,13 @@
     "slug": "polaris-raumflugzeuge-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "polarise",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -14009,6 +14800,13 @@
   },
   {
     "ats": "personio",
+    "slug": "prinzing-elektrotechnik-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "pro-me-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -14113,6 +14911,20 @@
   },
   {
     "ats": "personio",
+    "slug": "prokando",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "proliance",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "prologa-1",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -14136,6 +14948,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "prophotonix",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -14191,6 +15010,13 @@
     "slug": "proxima-energia",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "proxity-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -14413,6 +15239,13 @@
   },
   {
     "ats": "personio",
+    "slug": "questalpha",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "quibim",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -14473,6 +15306,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-11-30T12:17:24.586Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "r3robotics",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -14676,6 +15516,13 @@
   },
   {
     "ats": "personio",
+    "slug": "refinestudio",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "reformer-club",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -14766,9 +15613,23 @@
   },
   {
     "ats": "personio",
+    "slug": "renewtech",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "rentle",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "reos",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -14921,6 +15782,13 @@
     "slug": "riedel-bau-ag",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "riedel-immobilien",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -15083,6 +15951,13 @@
     "slug": "rs-traut",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "rta-srl",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -15288,6 +16163,13 @@
   },
   {
     "ats": "personio",
+    "slug": "sandhyagmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "sanktoberholz-retreat",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -15424,6 +16306,13 @@
   },
   {
     "ats": "personio",
+    "slug": "schluetersche-mediengruppe",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "schneckenburger-opm",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -15516,6 +16405,13 @@
     "slug": "scitaris",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "score-emden",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -15646,6 +16542,13 @@
   },
   {
     "ats": "personio",
+    "slug": "selbstbestimmt-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "selectjoob-1",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -15702,6 +16605,13 @@
   },
   {
     "ats": "personio",
+    "slug": "sereni-deutschland-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "serview-gmbh",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -15732,6 +16642,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-08-03T05:58:28.184Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "sfc",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -15921,6 +16838,13 @@
     "slug": "silvestergroup",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "simcon",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -16537,6 +17461,13 @@
   },
   {
     "ats": "personio",
+    "slug": "stb-zosel",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "stego-elektrotechnik",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -16649,6 +17580,13 @@
   },
   {
     "ats": "personio",
+    "slug": "stoeckli",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "stoff2",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -16671,6 +17609,13 @@
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
     "first_seen_at": "2026-05-01T14:35:14.559Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "straki",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -16999,6 +17944,13 @@
   },
   {
     "ats": "personio",
+    "slug": "synqony-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "synsero",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -17046,6 +17998,13 @@
     "slug": "syzygy-techsolutions",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "szallas",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -17504,6 +18463,13 @@
   },
   {
     "ats": "personio",
+    "slug": "thedo",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "thegame",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -17713,6 +18679,13 @@
     "slug": "tkh-airport-solutions",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "tmsgmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -18101,6 +19074,13 @@
   },
   {
     "ats": "personio",
+    "slug": "turbalabs",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "turbofix",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z",
@@ -18129,6 +19109,13 @@
     "slug": "twaice",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "twelve",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -18467,6 +19454,13 @@
   },
   {
     "ats": "personio",
+    "slug": "valaston",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "valencia",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -18506,6 +19500,13 @@
     "slug": "vamo",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "vande-bharat-project",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -18705,6 +19706,20 @@
   },
   {
     "ats": "personio",
+    "slug": "vidal-mmi-germany-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "viljaskolanangered",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "villaviva",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -18733,6 +19748,20 @@
     "slug": "virtualware",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "visiconsult-x-ray-systems-solutions-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "visiolab",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -18960,9 +19989,23 @@
   },
   {
     "ats": "personio",
+    "slug": "water",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "watr",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "watson-farley-williams-llp",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19043,6 +20086,13 @@
     "slug": "weissbiotech",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "wekita",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19134,9 +20184,30 @@
   },
   {
     "ats": "personio",
+    "slug": "wfggmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "wg-marzahner-tor-eg",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "wgroup",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "wholey",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19187,6 +20258,13 @@
     "slug": "willachgroup",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "willybognergmbh",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19314,6 +20392,20 @@
   },
   {
     "ats": "personio",
+    "slug": "workingbees-group",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "workist-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "worksimple",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -19341,6 +20433,13 @@
     "slug": "wscad",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "wsg",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19633,6 +20732,13 @@
   },
   {
     "ats": "personio",
+    "slug": "zbf",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "zebra",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
@@ -19666,6 +20772,13 @@
     "slug": "zero44",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "zero44-1",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   },
   {
     "ats": "personio",
@@ -19738,14 +20851,35 @@
   },
   {
     "ats": "personio",
+    "slug": "zukunftsmotor-gmbh",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "zuumeo",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
   },
   {
     "ats": "personio",
+    "slug": "zvoove",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
+  },
+  {
+    "ats": "personio",
     "slug": "zvoovech",
     "status": "transient_failure",
     "last_probed_at": "2026-12-14T18:02:14.667Z"
+  },
+  {
+    "ats": "personio",
+    "slug": "zytomics",
+    "status": "dead",
+    "last_probed_at": "2026-12-21T09:54:22.061Z",
+    "first_seen_at": "2026-12-21T09:38:27.317Z"
   }
 ]

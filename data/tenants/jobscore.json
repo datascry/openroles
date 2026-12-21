@@ -2899,6 +2899,13 @@
   },
   {
     "ats": "jobscore",
+    "slug": "glowaccounts",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:13.318Z",
+    "first_seen_at": "2026-12-21T09:39:02.621Z"
+  },
+  {
+    "ats": "jobscore",
     "slug": "goddessconnections",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:04:23.601Z",
@@ -5552,6 +5559,13 @@
   },
   {
     "ats": "jobscore",
+    "slug": "pricefx",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:13.318Z",
+    "first_seen_at": "2026-12-21T09:39:02.621Z"
+  },
+  {
+    "ats": "jobscore",
     "slug": "primedia",
     "status": "dead",
     "last_probed_at": "2026-12-14T18:04:23.601Z",
@@ -7222,6 +7236,13 @@
     "status": "dead",
     "last_probed_at": "2026-12-14T18:04:23.601Z",
     "first_seen_at": "2026-07-13T05:54:17.297Z"
+  },
+  {
+    "ats": "jobscore",
+    "slug": "trevorsliquor",
+    "status": "live",
+    "last_probed_at": "2026-12-21T09:54:13.318Z",
+    "first_seen_at": "2026-12-21T09:39:02.621Z"
   },
   {
     "ats": "jobscore",
